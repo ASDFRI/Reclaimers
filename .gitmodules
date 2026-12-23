@@ -10,3 +10,6 @@
 [submodule "Plugins/SingularisGeneralAbility"]
 	path = Plugins/SingularisGeneralAbility
 	url = https://github.com/ASDF-Singularis/SingularisGeneralAbility.git
+[submodule "Plugins/SingularisCarry"]
+	path = Plugins/SingularisCarry
+	url = https://github.com/ASDF-Singularis/SingularisCarry.git
