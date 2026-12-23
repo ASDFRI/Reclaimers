@@ -7,3 +7,6 @@
 [submodule "Plugins/SingularisEquipment"]
 	path = Plugins/SingularisEquipment
 	url = https://github.com/ASDF-Singularis/SingularisEquipment.git
+[submodule "Plugins/SingularisGeneralAbility"]
+	path = Plugins/SingularisGeneralAbility
+	url = https://github.com/ASDF-Singularis/SingularisGeneralAbility.git
