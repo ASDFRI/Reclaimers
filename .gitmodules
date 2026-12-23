@@ -16,3 +16,6 @@
 [submodule "Plugins/SingularisInteraction"]
 	path = Plugins/SingularisInteraction
 	url = https://github.com/ASDF-Singularis/SingularisInteraction.git
+[submodule "Plugins/SingularisQuest"]
+	path = Plugins/SingularisQuest
+	url = https://github.com/ASDF-Singularis/SingularisQuest.git
