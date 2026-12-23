@@ -1,3 +1,6 @@
 [submodule "Plugins/SingularisFirstPerson"]
 	path = Plugins/SingularisFirstPerson
 	url = https://github.com/ASDF-Singularis/SingularisFirstPerson.git
+[submodule "Plugins/SingularisInventory"]
+	path = Plugins/SingularisInventory
+	url = https://github.com/ASDF-Singularis/SingularisInventory.git
