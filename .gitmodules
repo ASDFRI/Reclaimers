@@ -13,3 +13,6 @@
 [submodule "Plugins/SingularisCarry"]
 	path = Plugins/SingularisCarry
 	url = https://github.com/ASDF-Singularis/SingularisCarry.git
+[submodule "Plugins/SingularisInteraction"]
+	path = Plugins/SingularisInteraction
+	url = https://github.com/ASDF-Singularis/SingularisInteraction.git
