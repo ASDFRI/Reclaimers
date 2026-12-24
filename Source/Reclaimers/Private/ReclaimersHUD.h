@@ -5,7 +5,7 @@
 
 #include "ReclaimersHUD.generated.h"
 
-UCLASS()
+UCLASS(Abstract, Blueprintable)
 class RECLAIMERS_API AReclaimersHUD : public AHUD
 {
 	GENERATED_BODY()

@@ -5,7 +5,7 @@
 
 #include "ReclaimersCharacter.generated.h"
 
-UCLASS()
+UCLASS(Abstract, Blueprintable)
 class RECLAIMERS_API AReclaimersCharacter : public ACharacter
 {
 	GENERATED_BODY()

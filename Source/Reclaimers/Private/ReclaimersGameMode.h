@@ -5,7 +5,7 @@
 
 #include "ReclaimersGameMode.generated.h"
 
-UCLASS()
+UCLASS(Abstract, Blueprintable)
 class RECLAIMERS_API AReclaimersGameMode : public AGameMode
 {
 	GENERATED_BODY()

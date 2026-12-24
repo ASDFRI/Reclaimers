@@ -5,7 +5,7 @@
 
 #include "ReclaimersPlayerController.generated.h"
 
-UCLASS()
+UCLASS(Abstract, Blueprintable)
 class RECLAIMERS_API AReclaimersPlayerController : public APlayerController
 {
 	GENERATED_BODY()

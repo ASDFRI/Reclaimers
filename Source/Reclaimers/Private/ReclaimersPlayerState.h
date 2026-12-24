@@ -5,7 +5,7 @@
 
 #include "ReclaimersPlayerState.generated.h"
 
-UCLASS()
+UCLASS(Abstract, Blueprintable)
 class RECLAIMERS_API AReclaimersPlayerState : public APlayerState
 {
 	GENERATED_BODY()

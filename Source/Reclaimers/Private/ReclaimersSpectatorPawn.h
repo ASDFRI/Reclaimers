@@ -5,7 +5,7 @@
 
 #include "ReclaimersSpectatorPawn.generated.h"
 
-UCLASS()
+UCLASS(Abstract, Blueprintable)
 class RECLAIMERS_API AReclaimersSpectatorPawn : public ASpectatorPawn
 {
 	GENERATED_BODY()

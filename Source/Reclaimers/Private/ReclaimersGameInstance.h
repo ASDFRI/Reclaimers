@@ -5,7 +5,7 @@
 
 #include "ReclaimersGameInstance.generated.h"
 
-UCLASS()
+UCLASS(Abstract, Blueprintable)
 class RECLAIMERS_API UReclaimersGameInstance : public UGameInstance
 {
 	GENERATED_BODY()
