@@ -12,7 +12,9 @@ public class Reclaimers : ModuleRules
 				"CoreUObject",
 				"Engine",
 				"InputCore",
-				"EnhancedInput"
+				"EnhancedInput",
+
+				"SingularisFirstPerson"
 			]
 		);
 	}
