@@ -22,3 +22,6 @@
 [submodule "Plugins/SingularisCombine"]
 	path = Plugins/SingularisCombine
 	url = https://github.com/ASDF-Singularis/SingularisCombine.git
+[submodule "Plugins/SingularisMorphVehicle"]
+	path = Plugins/SingularisMorphVehicle
+	url = https://github.com/ASDF-Singularis/SingularisMorphVehicle.git
